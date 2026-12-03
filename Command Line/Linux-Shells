@@ -1,1 +1,16 @@
+My Linux studies by exploring how shells work and how they allow users to interact with the operating system through the command line.
+I learned that the shell acts as an intermediary between the user and the OS, making it possible to execute commands and manage the system without relying entirely
+on a graphical interface.
 
+I practiced essential Linux commands such as pwd, cd, ls, cat, and grep, which helped me navigate directories, inspect files, and search for specific information. 
+I also explored different types of Linux shells, including Bash, Fish, and Zsh, understanding their features and differences. 
+This included learning about syntax highlighting, auto spell correction, command history, and tab completion.
+
+Another important part of this room was shell scripting. I learned how to create and execute Bash scripts, 
+starting with the shebang #!/bin/bash and using chmod +x to grant execution permissions. I also practiced working with variables, user input, loops, conditional statements, and comments to organize commands and automate repetitive tasks.
+
+To apply these concepts, I developed an understanding of how a script can validate user information before granting access to a bank locker. I also completed a practical exercise involving a script designed to search for specific keywords in .log files inside the /var/log directory. This required understanding the script's parameters and identifying the information hidden within the log files.
+
+By the end of this room, I had a better understanding of how Linux shells work and how scripting can make everyday tasks more efficient.
+These concepts are especially useful in cybersecurity, where command-line interaction and automation play an important role in system administration, 
+investigation, and security analysis.
