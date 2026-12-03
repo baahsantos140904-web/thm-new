@@ -1,1 +1,19 @@
+I continued exploring PowerShell and its role in system administration and cybersecurity, focusing on how its cmdlets can be used to retrieve information, 
+monitor system activity, and manage remote computers.
 
+I learned how to work with commands such as Get-ComputerInfo, Get-LocalUser, Get-NetIPConfiguration, and Get-NetIPAddress to inspect system details,
+local accounts, and network configurations. I also explored how PowerShell handles files and directories, using commands such as Get-ChildItem, Where-Object,
+and Select-Object to filter and organize information.
+
+Another important part of this study was real-time system analysis. I worked with Get-Process and Get-Service to inspect running processes and installed services, 
+while Get-NetTCPConnection helped me understand active network connections and the OwningProcess property. I also learned about Get-FileHash, 
+which can verify file integrity, and how Get-Item -Stream * can reveal Alternate Data Streams (ADS) associated with files.
+
+During the practical challenges, I used the information gathered from local user accounts and services to investigate suspicious changes on the machine.
+This helped me understand how seemingly ordinary system information can reveal signs of tampering and hidden activity.
+
+Finally, I studied PowerShell scripting and how it can automate repetitive tasks in cybersecurity.
+I also learned how Invoke-Command allows commands and scripts to run on remote computers through PowerShell, making system administration and remote management more efficient.
+
+These exercises helped me become more comfortable navigating PowerShell and understanding how it can be used for system monitoring, investigation,
+automation, and security analysis.
