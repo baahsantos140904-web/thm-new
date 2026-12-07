@@ -1,1 +1,12 @@
+After studying the OSI and TCP/IP models in Networking Concepts, I moved on to Networking Essentials,
+where I explored the protocols responsible for keeping devices connected and communicating across networks.
 
+I focused on DHCP, ARP, ICMP, routing, and NAT. I learned how DHCP automatically assigns network configurations through a four-step process,
+while ARP resolves IP addresses into MAC addresses so devices can communicate within a local network. I also explored ICMP and its role in 
+troubleshooting connectivity using tools such as ping and traceroute.
+
+Another important topic was routing, including EIGRP, a Cisco proprietary routing protocol. Finally,
+I studied NAT and how it allows multiple devices with private IP addresses to access the Internet through a single public IP address.
+
+This room helped me understand how different networking protocols work together behind everyday Internet connections and gave me a
+clearer view of how data travels between devices and networks.
