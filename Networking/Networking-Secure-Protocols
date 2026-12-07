@@ -1,0 +1,16 @@
+I continued my networking studies by focusing on secure communication protocols and how they protect information exchanged between devices.
+This room helped me understand the importance of securing network traffic, especially when sensitive data such as passwords and personal information is
+being transmitted.
+
+I explored TLS and its relationship with SSL, learning how encryption helps ensure confidentiality, integrity, and authenticity.
+I also studied HTTPS and how it uses TLS to protect communication between browsers and web servers. Another important topic was the security of email protocols,
+including SMTPS, POP3S, and IMAPS, as well as the risks associated with unencrypted communication.
+
+I also learned how SSH provides secure remote access through encrypted connections, replacing insecure protocols such as Telnet. Additionally,
+I explored SFTP and FTPS for secure file transfers and VPN technology for establishing protected connections between different networks.
+
+To finish the room, I worked with Wireshark to examine captured network traffic and understand how encrypted communication can be analyzed when the appropriate
+TLS session keys are available.
+
+This room helped me understand how security protocols protect network communication and why encryption is essential for maintaining the confidentiality and
+integrity of transmitted data.
