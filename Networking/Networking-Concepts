@@ -1,1 +1,9 @@
+Today, I started studying Networking Concepts as part of the Cyber Security 101 path on TryHackMe. 
+I focused on understanding the OSI model and the responsibilities of its different layers.
 
+One of the key concepts I reviewed was how each layer handles a specific part of network communication. 
+I learned that the Network Layer (Layer 3) is responsible for routing packets to the correct network, while the Presentation Layer (Layer 6)
+handles the encoding and formatting of application data.
+
+This activity helped me better understand how network communication is organized and why each OSI layer plays an important role in ensuring that data reaches 
+its destination correctly.
