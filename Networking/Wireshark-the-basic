@@ -1,0 +1,12 @@
+ a tool used to capture and analyze network traffic. The main focus was learning how to inspect packets, understand their structure, 
+and identify useful information within network captures.
+
+I started by exploring the Wireshark interface and capture file properties, including packet counts, file comments, and SHA256 hashes. Then, 
+I moved on to packet dissection, where I examined different protocol layers and identified information such as TTL values, TCP payload sizes, HTTP data,
+and packet timestamps.
+
+I also practiced packet navigation by searching for specific strings, reading packet comments, extracting files from captures, and analyzing warning messages. 
+Finally, I worked with display filters and HTTP streams to isolate traffic and investigate information exchanged between a client and a web server.
+
+This room gave me more practical experience with network traffic analysis and helped me understand how Wireshark can be used to investigate communication,
+identify unusual activity, and support cybersecurity analysis.
