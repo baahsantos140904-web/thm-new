@@ -1,1 +1,10 @@
+Exploring the core protocols responsible for different types of communication across the Internet. This room focused on understanding how devices access websites,
+transfer files, and send and receive emails. I studied DNS and how it translates domain names into IP addresses, as well as WHOIS,
+which provides information about domain registrations. I also explored HTTP and HTTPS, learning how browsers communicate with web servers and how HTTP 
+requests can be used to retrieve resources.
 
+Another important part of the room covered FTP and SMTP. I practiced understanding file transfers through FTP commands and learned how SMTP handles email delivery.
+Finally, I explored POP3 and IMAP, understanding the differences between downloading messages from a mail server and synchronizing emails across multiple devices.
+
+This room helped me connect the networking concepts I had previously studied with the protocols used in everyday Internet communication. 
+It also gave me more practical experience understanding how these services work through command-line interactions.
