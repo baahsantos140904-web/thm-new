@@ -1,0 +1,14 @@
+In this room, I learned how hashing functions work and why they are essential for password security and data integrity.
+I explored how different inputs generate fixed-length hash values and how even a small change in the original data can produce a completely different result.
+
+I studied the risks of insecure password storage, including plaintext passwords and outdated hashing algorithms.
+I also learned about salting and how algorithms such as bcrypt, scrypt, and yescrypt help protect stored passwords against attacks.
+
+During the practical exercises, I worked with hash identification and password cracking using tools such as Hashcat. I practiced recognizing different hash formats,
+understanding hash modes, and using wordlists to recover passwords from sample hashes.
+
+Another important topic was file integrity verification. I used SHA256 to calculate file hashes and explored how HMAC combines hashing with a secret key to verify
+data integrity and authenticity. I also reviewed the differences between hashing, encryption, and encoding.
+
+This room strengthened my understanding of cryptographic hashing and its practical applications in cybersecurity, especially in password protection,
+authentication, and file integrity checking.
