@@ -1,0 +1,18 @@
+Understanding how web applications communicate was the main focus of this study. I explored the structure behind websites and learned how different 
+components work together to deliver content and process user interactions.
+
+I studied the differences between front-end and back-end technologies, including HTML, CSS, JavaScript, databases, web servers, and Web Application Firewalls (WAF). 
+I also reviewed URL structures and their components, such as schemes, domains, ports, paths, query strings, and fragments.
+
+A significant part of the exercises focused on HTTP communication. I worked with request methods such as GET, POST, PUT, DELETE, and OPTIONS,
+learning how each one interacts with web resources. I also explored HTTP headers, request bodies, response structures, and status codes.
+
+The security section introduced important HTTP security headers, including Content-Security-Policy (CSP), Strict-Transport-Security (HSTS),
+and X-Content-Type-Options. I learned how directives such as script-src, includeSubDomains, and nosniff help protect web applications against different types of 
+attacks.
+
+For the practical challenge, I used GET, POST, and DELETE requests to interact with a simulated web application API. This allowed me to see how requests modify
+or retrieve information from a server and how the application responds to each action.
+
+This study strengthened my understanding of web application architecture, HTTP communication, and the security mechanisms used to protect websites. 
+These concepts provide an important foundation for moving into web application security and penetration testing.
