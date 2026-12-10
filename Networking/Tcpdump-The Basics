@@ -1,0 +1,12 @@
+ I learned how to use Tcpdump to capture and analyze network traffic directly from the command line. 
+The exercises helped me understand how protocols communicate behind the scenes and how packet analysis can reveal information that is not normally visible through 
+regular network interfaces.
+
+I practiced capturing packets, saving traffic to files, and applying filters to identify specific protocols, IP addresses, ports, and packet characteristics.
+I also explored options to control how captured packets are displayed, making it easier to interpret network activity.
+
+One of the most important parts was understanding how to inspect protocols such as ARP, DNS, ICMP, and TCP through real packet captures.
+I also practiced identifying TCP flags and filtering packets based on their size.
+
+This room gave me a better understanding of how network traffic can be monitored and investigated using command-line tools. 
+It was a useful step in developing my networking and traffic analysis skills.
