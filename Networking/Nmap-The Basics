@@ -1,0 +1,11 @@
+In this room, I learned how to use Nmap to discover active devices on a network and identify which ports are open.
+I explored how network scanning works and how this tool can help map systems and understand the services running on them.
+
+During the exercises, I practiced host discovery, TCP port scanning, and service version detection. I also learned about different scanning techniques,
+including TCP Connect and SYN scans, and how to adjust scanning speed using timing options.
+
+Another important part was understanding how to interpret scan results and control the information displayed in the terminal.
+I explored debugging options and different output formats for saving scan results.
+
+This room helped me become more familiar with Nmap and its role in network reconnaissance. I now have a better understanding of how to identify active hosts, 
+investigate open ports, and gather information about network services.
