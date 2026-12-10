@@ -1,0 +1,14 @@
+Working with John the Ripper gave me a practical look at how password security can be tested and how weak credentials can be exposed through different cracking
+techniques.
+
+Throughout this room, I explored several hash formats, including MD5, SHA1, SHA256, Whirlpool, and NTLM. 
+I practiced using wordlists such as RockYou and learned how dictionary attacks can help identify weak passwords.
+
+I also worked with Windows authentication hashes and Linux password hashes stored in /etc/shadow. Another interesting part was learning about Single Crack Mode 
+and custom rules, which allow John to generate password variations based on predictable patterns.
+
+The practical challenges also covered password-protected ZIP and RAR files, as well as SSH private keys. I used tools such as zip2john, rar2john,
+and ssh2john to prepare these files for password testing.
+
+By completing this room, I gained more practical experience with password auditing and understood better how attackers can exploit weak passwords,
+as well as why strong credentials and secure storage methods are essential.
