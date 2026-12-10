@@ -1,0 +1,12 @@
+The fundamentals of cryptography and how it helps protect information during digital communication. I explored why encryption is important
+for maintaining confidentiality, integrity, and authenticity, especially when handling sensitive information such as credit card data.
+
+I studied the difference between plaintext and ciphertext, as well as the processes of encryption and decryption. 
+I also explored historical encryption methods, including the Caesar Cipher, and understood why older algorithms like DES are no longer considered secure compared
+to modern standards such as AES.
+
+Another important part of the room involved understanding symmetric and asymmetric encryption, along with basic mathematical operations used in cryptography, 
+such as XOR and modulo. These exercises helped me understand some of the logic behind how encryption algorithms work.
+
+This room strengthened my understanding of how cryptography protects information and why it is essential to modern cybersecurity. 
+It also gave me a better foundation for studying more advanced encryption techniques.
