@@ -1,0 +1,13 @@
+Now, how public key cryptography works and why asymmetric encryption is important for secure digital communication.
+I explored the relationship between public and private keys and how they help with authentication, authenticity, and data integrity.
+
+I studied RSA and its mathematical foundations, including prime numbers, the calculation of n, and Euler's totient function. 
+I also practiced the Diffie-Hellman key exchange, understanding how two parties can establish a shared secret key over an insecure network.
+
+Another important topic was SSH, where I learned how cryptographic keys are used for secure remote access. I also explored digital signatures,
+digital certificates, and Let's Encrypt, understanding how websites prove their identity through TLS certificates.
+
+Finally, I worked with PGP and GPG, using GPG commands to import keys and decrypt an encrypted message.
+
+This room helped me understand how asymmetric cryptography is applied in real-world technologies and strengthened my knowledge of the mechanisms that
+make secure communication possible.
